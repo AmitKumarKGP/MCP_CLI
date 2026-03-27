@@ -85,7 +85,7 @@ def get_doc_contents(
 # TODO: Write a prompt to rewrite a doc in markdown format
 
 @mcp.prompt(
-    name = "rewrite doc in markdown",
+    name = "format",
     description = "Rewrite the document in markdown format"
 )
 
